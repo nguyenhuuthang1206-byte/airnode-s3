@@ -1,0 +1,26 @@
+Item,Designator,Qty,Manufacturer Part Number,Value,Package,Description
+1,J1,1,TYPE-C-31-M-12,USB-C 5V,USB_C_Receptacle_HRO_TYPE-C-31-M-12,USB 2.0-only 16P Type-C Receptacle connector
+2,F1,1,1206L110THYR,1.1A hold,Fuse_1206_3216Metric,"Resettable fuse, polymeric positive temperature coefficient"
+3,U2,1,USBLC6-2SC6,USBLC6-2SC6,SOT-23-6,"Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
+4,"R1,R2",2,RC0603FR-075K1L,5.1k,R_0603_1608Metric,Resistor
+5,U3,1,AP7361C-33E-13,AP7361C-33E,SOT-223-3_TabPin2,"1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223"
+6,"C1,C7,C8",3,GRM21BR61C106KE15L,10uF 16V,C_0805_2012Metric,Unpolarized capacitor
+7,C2,1,GRM31CR61C226KE15L,22uF 16V,C_1206_3216Metric,Unpolarized capacitor
+8,"C3,C6,C5,C9",4,GRM188R71H104KA93D,100nF 50V,C_0603_1608Metric,Unpolarized capacitor
+9,U1,1,ESP32-S3-WROOM-1-N16R8,ESP32-S3-WROOM-1-N16R8,ESP32-S3-WROOM-1,"RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD"
+10,R3,1,RC0603FR-0710KL,10k,R_0603_1608Metric,Resistor
+11,"C4,C10,C11",3,GRM188R61E105KA12D,1uF 25V,C_0603_1608Metric,Unpolarized capacitor
+12,SW1,1,PTS810 SJM 250 SMTR LFS,RESET,SW_SPST_PTS810,"Push button switch, generic, two pins"
+13,SW2,1,PTS810 SJM 250 SMTR LFS,BOOT,SW_SPST_PTS810,"Push button switch, generic, two pins"
+14,"R6,R8",2,RC0603FR-071KL,1k,R_0603_1608Metric,Resistor
+15,D1,1,150060GS75000,GREEN,LED_0603_1608Metric,Light emitting diode
+16,U4,1,SCD41-D-R2,SCD41 (0x62),Sensirion_SCD4x-1EP_10.1x10.1mm_P1.25mm_EP4.8x4.8mm,"Photoacoustic CO2 sensor, 40 000 ppm, I2C, 2.4-5.5 V, High accuracy  400 - 5000 ppm"
+17,U5,1,SGP41-D-R4,SGP41 (0x59),Sensirion_SGP41_DFN-6-1EP_2.44x2.44mm_P0.8mm,"VOC and NOx sensor, I2C 0x59, DFN-6"
+18,R7,1,RC0603FR-074R7L,4.7R,R_0603_1608Metric,Resistor
+19,"R4,R5",2,RC0603FR-074K7L,4.7k,R_0603_1608Metric,Resistor
+20,J3,1,SM04B-SRSS-TB(LF)(SN),QWIIC,JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,"Generic connectable mounting pin connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+21,J2,1,61300811121,2.13in e-paper,PinHeader_1x08_P2.54mm_Vertical,"Generic connector, single row, 01x08, script generated"
+22,BZ1,1,TMB12A03,3V active,Buzzer_12x9.5RM7.6,"Buzzer, polarized"
+23,Q1,1,2N7002,2N7002,SOT-23,"0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
+24,R9,1,RC0603FR-07100KL,100k,R_0603_1608Metric,Resistor
+25,D2,1,B5819W-TP,B5819W,D_SOD-123,Schottky diode

@@ -1,5 +1,5 @@
 """
-AirNode-S3 Offline Edge-AI TinyAirMLP Python Reference & Unit Test Suite.
+AirNode-S3 Python copy of the AirNode-S3 classifier, with tests. The weights are set by hand.
 Mirrors the exact weights in firmware/src/main.cpp for offline verification & CSV telemetry logging.
 """
 import math
@@ -58,7 +58,7 @@ def run_tests():
     # 4. Mild ventilation recommended
     c4, p4, _ = classify(1050, 1020, 150, 145, 4, 24.5)
     assert c4 in ("VENTILATE", "STALE_CO2"), f"Expected VENTILATE/STALE_CO2, got {c4}"
-    print(f"TINYML_TESTS_PASS: clean=({c1},{p1}) flux=({c2},{p2}) stale=({c3},{p3}) mild=({c4},{p4})")
+    print(f"CLASSIFIER_TESTS_PASS: clean=({c1},{p1}) flux=({c2},{p2}) stale=({c3},{p3}) mild=({c4},{p4})")
 
 
 if __name__ == "__main__":

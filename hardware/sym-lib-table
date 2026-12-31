@@ -1,0 +1,4 @@
+(sym_lib_table
+ (version 7)
+ (lib (name "AirNode")(type "KiCad")(uri "${KIPRJMOD}/AirNode.kicad_sym")(options "")(descr "Project library"))
+)
