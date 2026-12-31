@@ -43,6 +43,16 @@
     .preset { background: var(--card2); color: var(--text); border: 1px solid var(--border); border-radius: 6px; padding: 5px 10px; cursor: pointer; font-size: 0.82rem; }
     .preset:hover { border-color: var(--teal); }
     footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.84rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+    .cad-card { margin-bottom: 24px; }
+    .cad-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+    .cad-btns { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .cad-btn { background: var(--card2); color: var(--text); border: 1px solid var(--border); border-radius: 6px; padding: 5px 10px; font-size: 0.8rem; cursor: pointer; }
+    .cad-btn:hover, .cad-btn.active { border-color: var(--teal); color: var(--teal); }
+    .cad-stage { width: 100%; height: 420px; border-radius: 10px; border: 1px solid var(--border); overflow: hidden; background: #091017; }
+    .cad-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-top: 10px; font-size: 0.8rem; color: var(--muted); }
+    .cad-legend { display: flex; flex-wrap: wrap; gap: 10px; }
+    .cad-chip { display: inline-flex; align-items: center; gap: 5px; }
+    .cad-chip i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
   </style>
 </head>
 <body>
@@ -66,6 +76,27 @@
     </div>
 
     <img class="hero" src="img/airnode_cover_7x5.png" alt="AirNode-S3 Studio Render" />
+
+    <div class="card cad-card" id="cad-viewer">
+      <div class="cad-bar">
+        <h2 style="margin:0;">Interactive 3D Enclosure &amp; PCB Stackup (Live STL Viewer)</h2>
+        <div class="cad-btns">
+          <label style="margin:0;display:flex;align-items:center;gap:6px;font-size:0.82rem;">Explode <strong class="cad-explode-val" style="color:var(--teal);">0%</strong>
+            <input class="cad-explode" type="range" min="0" max="100" value="0" style="width:110px;" />
+          </label>
+          <button class="cad-btn" data-cad-act="iso">Iso</button>
+          <button class="cad-btn" data-cad-act="top">Top</button>
+          <button class="cad-btn" data-cad-act="front">Front</button>
+          <button class="cad-btn" data-cad-act="wire">Wireframe</button>
+          <button class="cad-btn active" data-cad-act="spin">Auto-Spin</button>
+        </div>
+      </div>
+      <div class="cad-stage"></div>
+      <div class="cad-foot">
+        <div class="cad-legend"></div>
+        <span class="cad-status">Loading 3 binary STL parts...</span>
+      </div>
+    </div>
 
     <div class="grid">
       <div class="card">
@@ -149,6 +180,20 @@
     }
     ['sCo2','sVoc','sDvoc','sNox'].forEach(id=>document.getElementById(id).addEventListener('input',run));
     run();
+  </script>
+  <script type="module">
+    import { initCadViewer } from './cad_viewer.js';
+    initCadViewer('cad-viewer', {
+      bg: 0x091017,
+      parts: [
+        { name: 'Desk Stand', url: 'models/03_desk_stand.stl', color: 0x475569, explode: [0, 0, -22] },
+        { name: 'Bottom Base', url: 'models/01_bottom_base.stl', color: 0x334155, explode: [0, 0, -6] },
+        { name: 'Top Bezel', url: 'models/02_top_bezel.stl', color: 0x2dd4bf, explode: [0, 0, 24] },
+      ],
+      primitives: [
+        { name: '2-Layer PCB (76x48mm)', type: 'box', size: [76, 48, 1.6], pos: [38, 24, 8.0], color: 0x15803d, explode: [0, 0, 8] },
+      ],
+    });
   </script>
 </body>
 </html>
