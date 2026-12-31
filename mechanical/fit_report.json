@@ -1,0 +1,37 @@
+{
+  "project": "AirNode-S3",
+  "cad_engine": "FreeCAD 1.1.4",
+  "max_interference_mm3": 0.0,
+  "collisions": [],
+  "fit_pass": true,
+  "total_enclosure_cm3": 60.15,
+  "parts": {
+    "01_Bottom_Base": {
+      "volume_cm3": 18.66,
+      "bbox_mm": [
+        83.0,
+        55.0,
+        12.0
+      ],
+      "valid": true
+    },
+    "02_Top_Bezel": {
+      "volume_cm3": 15.2,
+      "bbox_mm": [
+        83.0,
+        55.0,
+        11.8
+      ],
+      "valid": true
+    },
+    "03_Desk_Stand": {
+      "volume_cm3": 26.29,
+      "bbox_mm": [
+        68.0,
+        42.0,
+        13.8
+      ],
+      "valid": true
+    }
+  }
+}
