@@ -1,5 +1,7 @@
 # AirNode-S3 — Offline Edge-AI Desk Air Quality & Solder-Flux Monitor
 
+> **Do not fabricate rev 1.0.** A pin-by-pin review on 31 Dec 2026 found that the ESP32-S3-WROOM-1 (U1), SCD41 (U4), SGP41 (U5) and USB-C (J1) are wired by placeholder pin numbers that do not match the datasheets. ERC and DRC pass because the symbols and footprints share the same wrong numbering. A corrected revision is in progress.
+
 ![AirNode-S3 Cover](docs/img/airnode_cover_7x5.png)
 
 **AirNode-S3** is a complete open-source **Edge AI & IoT** desk monitor combining **KiCad 10 2-layer hardware**, a **FreeCAD 1.1 convection-cooled 3D enclosure**, and an **offline TinyML classifier (`TinyAirMLP`)** running natively on an **ESP32-S3-WROOM-1** in under `40 µs` with zero cloud dependency.
